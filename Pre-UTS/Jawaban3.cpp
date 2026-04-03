@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int n;
+    cout << "Masukkan jumlah baris: ";
+    cin >> n;
+    cout << "Segitiga Pascal:\n";
+    for (int i = 0; i < n; i++) {
+        int angka = 1;
+
+        for (int j = 0; j <= i; j++) {
+            cout << angka << " ";
+            angka = angka * (i - j) / (j + 1);
+        }
+        cout << endl;
+    }
+return 0;
+}
